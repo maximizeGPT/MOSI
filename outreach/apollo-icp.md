@@ -1,7 +1,30 @@
 # Apollo ICP & Search Spec
 
-Run this the moment `Apollo_io` is authorized. Nothing here needs interpretation — it's meant to
-be executed.
+> ## ⚠️ Apollo is on the Free plan — the API is fully blocked
+>
+> Authorization is done and the connection works, but **every Apollo API endpoint returns
+> `API_INACCESSIBLE` on a Free plan**, confirmed against both:
+>
+> - `api/v1/mixed_people/api_search` (prospecting) — blocked
+> - `api/v1/people/match` (enrichment) — blocked
+>
+> Account state: **75 lead credits**, **0 export credits**, waterfall email/phone disabled.
+> Those 75 lead credits are only spendable inside the Apollo **web UI** — they cannot be reached
+> through MCP or the API.
+>
+> **What this means:** Apollo can't source or enrich anything programmatically until the account
+> is on a paid plan. Two ways forward:
+>
+> 1. **Upgrade Apollo.** Paid plans include full API access, at which point every spec below runs
+>    as written.
+> 2. **Use the Apollo web UI manually** with the filters below, or skip Apollo entirely. Batch 1
+>    of the target list (`lists/targets-batch-1.md`, gitignored) was sourced by web/LinkedIn search
+>    instead and needs no Apollo at all.
+>
+> The specs below are correct and unchanged — they're written against Apollo's real filter fields
+> and work either in the UI today or via the API after an upgrade.
+
+Nothing here needs interpretation — it's meant to be executed.
 
 **Weighting: ~70% US / 30% Canada.** Your warm network is Toronto-heavy, so cold outreach exists
 primarily to buy you the US market.
