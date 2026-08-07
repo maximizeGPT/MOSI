@@ -12,8 +12,9 @@ because it stops being true the moment a prospect Googles you and finds a pitch.
 
 | Item | State | Action needed |
 |---|---|---|
-| Apollo MCP | **Not authorized** — no tools loaded | Authorize `Apollo_io` in claude.ai connector settings, or `/mcp` in an interactive session |
-| Calendly MCP | **Token expired** — reads worked, writes rejected | Re-authorize; or create the research event type manually (spec below) |
+| Apollo | Authorized, but on the **Free plan** — the entire API returns `API_INACCESSIBLE` | Upgrade to any paid plan for API access, or use the web UI manually. See `apollo-icp.md`. |
+| Target list | **29 contacts sourced** without Apollo, all Senior Manager and above | `lists/targets-batch-1.md` (gitignored) |
+| Calendly research link | ✅ Created — `calendly.com/rayedwasif/discovery-w-mohammed` | Confirm it's hidden from your public page |
 | Sending domain | Using `rayedwasif@gmail.com` | None — plan is built to fit Gmail's limits. See volume math. |
 | Existing Calendly page | `calendly.com/rayedwasif` shows *"Let's Discuss your Automation!"* | Deactivate or hide it before outreach starts. See "Credibility leaks". |
 
@@ -59,8 +60,8 @@ peer-tier and Toronto-weighted, so the cold leg is load-bearing, not supplementa
 |---|---:|---:|---|
 | Warm — direct (Partner + SM) | ~9, fewer after conflict screen | 5–8 | Only 9 of your 58 audit contacts are at the tier you want. |
 | Warm — referrals from peers | ~20 peers asked | 8–14 | **Highest-leverage activity in this plan.** Every peer intro is worth ~50 cold emails. |
-| Cold — Apollo-sourced | ~450–500 | 12–20 | 3% reply-to-booked. Carries the entire US market. |
-| **Total** | | **25–42** | Meets the 25–40 target, but only if Apollo gets authorized. |
+| Cold — sourced list | ~450–500 | 12–20 | 3% reply-to-booked. Carries the entire US market. |
+| **Total** | | **25–42** | Meets the 25–40 target. Apollo's free plan caps sourcing — see `apollo-ui-runbook.md`. |
 
 Spread across 90 days, the cold leg is **~6 sends/day**. Gmail handles that indefinitely.
 
@@ -118,12 +119,14 @@ Your emails will say "this is not a sales call." Anyone senior will verify that 
 
 ---
 
-## Calendly research event type (create manually — token expired)
+## Calendly research event type — ✅ created
 
-Do **not** reuse the automation event type. Create a new one:
+**Link: `calendly.com/rayedwasif/discovery-w-mohammed`** — use this in every email. Never share the
+root `calendly.com/rayedwasif`, which still surfaces the automation sales page.
 
-- **Name:** Audit Practice Research Call
-- **Duration:** 20 minutes
+Check these settings on it:
+
+- **Duration:** 20 minutes (not 30 — the smaller ask converts better at this seniority)
 - **Location:** Zoom
 - **Custom questions:** none. Every required question you add costs you bookings, and asking
   "what do you want to automate?" destroys the research framing.
@@ -168,16 +171,20 @@ August–September rather than saving it.
 | File | What it is |
 |---|---|
 | `warm-network.md` | What your existing network actually contains, and the hard rule on the Siegfried workbook. **Read first.** |
-| `apollo-icp.md` | Exact Apollo People Search filters, target firm lists, and saved-search definitions. Run once Apollo is authorized. |
+| `apollo-icp.md` | Target firm lists and exact search filters, by tier and geography. Valid in the Apollo UI today, or via the API after an upgrade. |
+| `apollo-ui-runbook.md` | How to work Apollo's web UI within a 75-credit ceiling, including a ready-to-paste browser prompt. |
 | `email-sequences.md` | Warm, referral, and cold copy. Send-ready. |
 | `discovery-call-guide.md` | The call itself — question bank, forbidden questions, and how to record findings. |
+| `lists/targets-batch-1.md` | 29 sourced contacts, all Senior Manager and above. Gitignored — contact data. |
 
 ## Do these three things first
 
-1. **Authorize Apollo** — it carries half your calls and nothing can start without it.
-2. **Hide the "Let's Discuss your Automation!" Calendly event** and create the research event type.
-3. **Message 20 ex-Deloitte peers this week** with the Track A email, and ask every one of them for
-   an introduction. That's free, immediate, and worth more than the entire cold leg.
+1. **Message 20 ex-Deloitte peers this week** with the Track A email, asking each for an
+   introduction upward. Free, immediate, needs no tooling, and worth more than the entire cold leg.
+2. **Hide the "Let's Discuss your Automation!" Calendly event** so your research link is the only
+   thing a prospect can find.
+3. **Start on `lists/targets-batch-1.md` via LinkedIn**, not email — your Deloitte and CPA
+   credentials do the work for you there, and it costs no Apollo credits and risks no mailbox.
 
 ---
 
