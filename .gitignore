@@ -1,0 +1,6 @@
+# Never commit contact data, exports, or employer work product to this repo.
+*.xlsm
+*.xlsx
+*.csv
+outreach/lists/
+outreach/private/
